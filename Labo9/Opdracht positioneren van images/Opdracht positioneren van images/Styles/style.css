@@ -1,4 +1,27 @@
-article>image
+body
 {
-    float: left;
+    background-color: cyan;
+}
+
+article {
+    margin: 5px auto;
+    padding: 10px;
+    border: 1px solid lightgray;
+    font-size: 1.2em;
+    /* Zorgt ervoor dat de afbeelding binnen het artikel blijft */
+    overflow: auto;
+    background-color: lightgray;
+}
+
+article:nth-of-type(odd) img {
+    float: left;          /* Plaatst de afbeelding links */
+    margin-right: 10px;   /* Ruimte tussen afbeelding en tekst */
+    padding-left: 10px;   /* Extra ruimte aan de linkerkant */
+}
+
+
+article:nth-of-type(even) img {
+    float: right;         /* Plaatst de afbeelding rechts */
+    margin-left: 10px;    /* Ruimte tussen afbeelding en tekst */
+    padding: 10px;        /* Extra ruimte rond de afbeelding */
 }

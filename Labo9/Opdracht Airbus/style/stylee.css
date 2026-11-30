@@ -1,0 +1,158 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Stelt het standaard lettertype van de website in */
+}
+
+
+.page-width {
+    display: grid;                               /* Gebruikt CSS Grid voor de pagina-indeling */
+    grid-template-columns: 70% 25%;              /* Verdeelt de ruimte: 70% voor de inhoud, 25% voor de sidebar/aside */
+    width: 95%;                                  /* Maakt de pagina 95% breed zodat er wat marge rondom overblijft */
+    margin: 0 auto;                              /* Centreert de gehele website horizontaal op het scherm */
+}
+
+
+h1,
+h2 {
+    color: darkblue;                             /* Geeft hoofdtitels een donkerblauwe kleur */
+    text-align: center;                          /* Centreert de koppen horizontaal */
+}
+
+h1 {
+    font-size: 3em;                              /* Maakt hoofdtitels extra groot (3 keer de standaardtekengrootte) */
+    font-weight: bold;                           /* Maakt de tekst vetgedrukt */
+    font-style: italic;                          /* Zet de tekst schuingedrukt */
+    margin-top: 0;                               /* Verwijdert de standaardbovenmarge */
+}
+
+h2 {
+    font-size: 2.4em;                            /* Maakt sublieme koppen groot (2.4 keer de standaardtandgrootte) */
+    margin-bottom: 0;                            /* Verwijdert de ondermarge */
+}
+
+h3 {
+    background-color: blue;                      /* Geeft zijbalkkoppen een blauwe achtergrondkleur */
+    color: white;                                /* Maakt de tekstkleur van de kop wit */
+    text-align: center;                          /* Centreert de tekst in de kop */
+    font-size: 1.2em;                            /* Stelt de lettergrootte van de kop in */
+}
+
+header {
+    background-image: url(../images/bgsky3.jpg); /* Stelt de achtergrondafbeelding (lucht) in */
+    background-size: cover;                      /* Zorgt dat de achtergrondafbeelding de hele header bedekt */
+    background-position: center;                 /* Centreert de achtergrondafbeelding */
+    grid-column: span 2;                         /* Laat de header over beide kolommen van het grid heen lopen */
+    height: 200px;                               /* Bepaalt de vaste hoogte van de header */
+    display: flex;                               /* Activeert flexbox voor flexibele indeling van de elementen */
+    align-items: center;                         /* Centreert de inhoud verticaal in het midden */
+    justify-content: center;                     /* Centreert de inhoud horizontaal in het midden */
+    position: relative;                          /* Maakt absolute positionering binnen de header mogelijk */
+}
+
+.header-tekst {
+    text-align: center;                          /* Centreert de tekstgroep (titel en ondertitel) */
+}
+
+header h1 {
+    font-size: 3em;                              /* Bepaalt de grootte van de header-titel */
+    font-weight: bold;                           /* Maakt de header-titel vet */
+    font-style: italic;                          /* Maakt de header-titel schuin */
+    color: darkblue;                             /* Maakt de header-titel donkerblauw */
+    margin: 0;                                   /* Verwijdert alle marges rondom de titel */
+}
+
+header p {
+    font-size: 1.8em;                            /* Maakt de ondertitel in de header lekker groot */
+    font-weight: bold;                           /* Maakt de ondertitel vet */
+    font-style: italic;                          /* Maakt de ondertitel schuin */
+    color: darkblue;                             /* Geeft de ondertitel een donkerblauwe kleur */
+    margin: 5px 0 0 0;                           /* Voegt een klein ruimte-elementje toe tussen h1 en p */
+}
+
+header img {
+    position: absolute;                          /* Plaatst het vliegtuigje los van de normale tekststroom */
+    right: 20px;                                 /* Dwingt het vliegtuigje om aan de rechterkant te plakken */
+    max-height: 100px;                           /* Beperkt de maximale hoogte van het vliegtuigplaatje */
+}
+
+figure {
+    float: left;                                 /* Laat de figuur (logo) naar links zweven */
+    padding-top: 20px;                           /* Voegt ruimte toe aan de bovenkant van de figuur */
+}
+
+p > span {
+    color: darkblue;                             /* Geeft specifieke span-teksten binnen paragrafen een blauwe kleur */
+    font-weight: bold;                           /* Maakt deze specifieke span-teksten vet */
+}
+
+aside {
+    border: 1px solid #737373;                   /* Geeft de zijbalk (nieuws) een grijze rand */
+    background-color: #ffffff;                   /* Stelt de achtergrondkleur van de zijbalk in op wit */
+    grid-column: 2;                              /* Plaats de zijbalk in de tweede kolom van het grid */
+    box-sizing: border-box;                      /* Zorgt dat padding en randen binnen de breedte vallen */
+}
+
+.content {
+    grid-column: 1;                              /* Plaatst de hoofdinhoud in de eerste kolom van het grid */
+    box-sizing: border-box;                      /* Zorgt dat padding en randen binnen de breedte vallen */
+}
+
+
+footer,
+.bottom {
+    grid-column: span 2;                         /* Laat footer en bottom-navigatie over de volle breedte lopen */
+}
+
+.bottom {
+    width: 100%;                                 /* Laat de onderste balk de volledige breedte innemen */
+    background-color: #515151;                   /* Geeft de onderste balk een donkergrijze achtergrond */
+    color: white;                                /* Maakt de tekstkleur in de balk wit */
+    line-height: 2em;                            /* Bepaalt de regelhoogte voor betere leesbaarheid */
+}
+
+.bottom > div {
+    width: 200px;                                /* Geeft de blokken in de onderste balk een vaste breedte */
+    margin-left: 120px;                          /* Voegt ruimte toe aan de linkerkant van elk blok */
+    display: inline-block;                       /* Zet de blokken netjes naast elkaar */
+}
+
+.bottom a {
+    color: inherit;                              /* Laat links de kleur van de omgeving overnemen */
+}
+
+.bottom a:hover {
+    color: red;                                  /* Laat links rood kleuren wanneer je er met de muis over hovert */
+}
+
+footer > p {
+    text-align: center;                          /* Centreert de copyright-tekst in de footer */
+    background-color: white;                     /* Geeft de copyright-regel een witte achtergrond */
+}
+
+
+.gallery {
+    background-color: #7e7e7e;                   /* Geeft de achtergrond van de galerij een grijze kleur */
+    line-height: 0;                              /* Verwijdert de standaard witruimte onder afbeeldingen */
+}
+
+.foto {
+    display: inline-block;                       /* Zorgt dat foto's netjes in een rij naast elkaar vloeien */
+    border: 1px dotted white;                    /* Geeft elke foto een wit gestippeld randje */
+    margin: 20px;                                /* Voegt ruimte rondom elke foto toe */
+}
+
+.foto > img {
+    height: 180px;                               /* Stelt een vaste hoogte in voor alle galerij-foto's */
+    width: 180px;                                /* Stelt een vaste breedte in voor alle galerij-foto's */
+    border: 10px solid white;                    /* Maakt een mooie witte kader-rand rondom de foto's */
+    box-sizing: border-box;                      /* Houdt de afmetingen netjes binnen de perken */
+}
+
+.introduction > p {
+    overflow: hidden;                            /* Verbergt eventuele overlappende elementen */
+    text-align: justify;                         /* Vult de tekst netjes uit van kant tot kant */
+}
+
+.introduction {
+    padding: 20px;                               /* Voegt binnenruimte (padding) toe rondom de introductie */
+}
